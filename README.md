@@ -291,3 +291,8 @@ If this MCP server has helped prevent errors in your workflow, please consider s
 **Last Updated:** 2026-01-10  
 **Rules Count:** 21 numbered rules  
 **Failure Patterns Analyzed:** 96+
+
+## Hosted deployment
+
+A hosted deployment is available on [Fronteir AI](https://fronteir.ai/mcp/optimaquantum-claude-critical-rules-mcp).
+
