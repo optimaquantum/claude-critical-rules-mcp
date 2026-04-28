@@ -1,3 +1,5 @@
+[![MseeP.ai Security Assessment Badge](https://mseep.net/pr/optimaquantum-claude-critical-rules-mcp-badge.png)](https://mseep.ai/app/optimaquantum-claude-critical-rules-mcp)
+
 # Claude Critical Rules MCP Server
 
 > **MCP server providing automatic enforcement of 21 critical rules for Claude AI, based on 96+ documented failure patterns**
